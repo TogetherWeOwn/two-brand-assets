@@ -1,0 +1,6 @@
+__pycache__/
+*.blend[0-9]*
+*.gcode
+.cache/
+.venv/
+.ruff_cache/

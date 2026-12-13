@@ -1,0 +1,10 @@
+Logo 24 closed profiles
+merch/Logo-night (4800, 2961) (19, 19, 4781, 2942)
+merch/Logo-day (4800, 2961) (19, 19, 4781, 2942)
+merch/Logo-ink (4800, 2961) (19, 19, 4781, 2942)
+merch/Logo-paper (4800, 2961) (19, 19, 4781, 2942)
+Icon 4 closed profiles
+merch/Icon-night (4800, 4800) (19, 19, 4781, 4781)
+merch/Icon-day (4800, 4800) (19, 19, 4781, 4781)
+merch/Icon-ink (4800, 4800) (19, 19, 4781, 4781)
+merch/Icon-paper (4800, 4800) (19, 19, 4781, 4781)

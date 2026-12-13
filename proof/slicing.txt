@@ -1,0 +1,6 @@
+prints/Medallion.stl one closed solid [98.  98.   4.6] mm 23 layers 28059 mm3
+prints/Medallion.3mf one closed solid [98.  98.   4.6] mm 23 layers 28059 mm3
+prints/KeyTag.stl one closed solid [48.  48.   4.2] mm 21 layers 6188 mm3
+prints/KeyTag.3mf one closed solid [48.  48.   4.2] mm 21 layers 6188 mm3
+prints/DeskPlate.stl one closed solid [176.   113.43   4.6 ] mm 23 layers 68994 mm3
+prints/DeskPlate.3mf one closed solid [176.   113.43   4.6 ] mm 23 layers 68994 mm3

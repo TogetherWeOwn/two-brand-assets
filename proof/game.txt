@@ -1,0 +1,3 @@
+Relay   22 meshes   9 checked poses   maximum matrix element error 0.0000008
+Fold   22 meshes   9 checked poses   maximum matrix element error 0.0000005
+Perihelion   22 meshes   9 checked poses   maximum matrix element error 0.0000014
