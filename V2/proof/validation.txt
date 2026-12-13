@@ -1,0 +1,16 @@
+proof/Seat.mp4 1280 720 157 seconds 3768 frames stereo decoded
+film/F14.mp4 1280 720 12 seconds 288 frames stereo decoded
+film/F15.mp4 1280 720 22 seconds 528 frames stereo decoded
+film/F16.mp4 1280 720 9 seconds 216 frames stereo decoded
+film/F17.mp4 1280 720 16 seconds 384 frames stereo decoded
+film/F18.mp4 1280 720 8 seconds 192 frames stereo decoded
+film/F19.mp4 1280 720 19 seconds 456 frames stereo decoded
+film/F20.mp4 1280 720 13 seconds 312 frames stereo decoded
+film/F21.mp4 1280 720 26 seconds 624 frames stereo decoded
+film/F22.mp4 1280 720 6 seconds 144 frames stereo decoded
+film/F23.mp4 720 1280 11 seconds 264 frames stereo decoded
+Ten chapter times and 30 reel comparisons passed. Moth poses at 0 and 8 seconds match.
+30 SVG marks match all five source paths. PNGs match size and density. All mockups opened. One sticker silhouette.
+Book 32 pages rendered, text in bounds
+Deck 2 pages rendered, text in bounds
+All 36 CAD parts have paired slice reports.

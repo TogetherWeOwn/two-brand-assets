@@ -2,6 +2,8 @@
 
 Private source library and motion studies for review · December 13, 2026
 
+[Volume 2 · Save me a seat](V2/README.md) · [Ten new shorts](V2/proof/Seat.mp4) · [Print and merchandise guide](V2/proof/Book.pdf)
+
 [Watch the 13 chapter reel](proof/TWO-13.mp4) · [Print guide](proof/TWO-Print-Guide.pdf) · [All scenes and print parts](COLLECTION.md)
 
 Download the MP4 for sound and chapters. The first new study starts at 00:22.5. Each row below shows one shot in reel order. All 13 are review copies.

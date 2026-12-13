@@ -1,0 +1,10 @@
+PRODUCT dial 5 parts, Blender opened and GLB positions and dimensions checked
+PRODUCT switchback 5 parts, Blender opened and GLB positions and dimensions checked
+PRODUCT both 2 parts, Blender opened and GLB positions and dimensions checked
+PRODUCT curtain 5 parts, Blender opened and GLB positions and dimensions checked
+PRODUCT score 11 parts, Blender opened and GLB positions and dimensions checked
+PRODUCT planter 2 parts, Blender opened and GLB positions and dimensions checked
+PRODUCT cinema 7 parts, Blender opened and GLB positions and dimensions checked
+PRODUCT dog 4 parts, Blender opened and GLB positions and dimensions checked
+PRODUCT summit 2 parts, Blender opened and GLB positions and dimensions checked
+PRODUCT press 2 parts, Blender opened and GLB positions and dimensions checked

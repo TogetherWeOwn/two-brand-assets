@@ -1,0 +1,72 @@
+V2/object/dial/Back.stl one solid [ 93. 119.  12.] mm 60 layers 44714 mm3
+V2/object/dial/Back.3mf one solid [ 93. 119.  12.] mm 60 layers 44714 mm3
+V2/object/dial/Cap.stl one solid [14. 14.  2.] mm 10 layers 308 mm3
+V2/object/dial/Cap.3mf one solid [14. 14.  2.] mm 10 layers 308 mm3
+V2/object/dial/Hook.stl one solid [16.  16.  10.6] mm 53 layers 1325 mm3
+V2/object/dial/Hook.3mf one solid [16.  16.  10.6] mm 53 layers 1325 mm3
+V2/object/dial/Selector.stl one solid [85.97 86.    3.6 ] mm 18 layers 17030 mm3
+V2/object/dial/Selector.3mf one solid [85.97 86.    3.6 ] mm 18 layers 17030 mm3
+V2/object/dial/Window.stl one solid [92.  42.   4.2] mm 21 layers 9617 mm3
+V2/object/dial/Window.3mf one solid [92.  42.   4.2] mm 21 layers 9617 mm3
+V2/object/switchback/Court.stl one solid [120. 146.  24.] mm 120 layers 129653 mm3
+V2/object/switchback/Court.3mf one solid [120. 146.  24.] mm 120 layers 129653 mm3
+V2/object/switchback/Run.stl one solid [65.  4. 40.] mm 200 layers 10400 mm3
+V2/object/switchback/Run.3mf one solid [65.  4. 40.] mm 200 layers 10400 mm3
+V2/object/switchback/Tower.stl one solid [106. 174.  41.] mm 205 layers 137526 mm3
+V2/object/switchback/Tower.3mf one solid [106. 174.  41.] mm 205 layers 137526 mm3
+V2/object/both/Grips.stl one solid [209. 156.  19.] mm 95 layers 130602 mm3
+V2/object/both/Grips.3mf one solid [209. 156.  19.] mm 95 layers 130602 mm3
+V2/object/both/Labyrinth.stl one solid [147. 147.  13.] mm 65 layers 71290 mm3
+V2/object/both/Labyrinth.3mf one solid [147. 147.  13.] mm 65 layers 71290 mm3
+V2/object/curtain/Left.stl one solid [26.  28.   6.4] mm 32 layers 1912 mm3
+V2/object/curtain/Left.3mf one solid [26.  28.   6.4] mm 32 layers 1912 mm3
+V2/object/curtain/Marquee.stl one solid [110.   17.    2.8] mm 14 layers 3806 mm3
+V2/object/curtain/Marquee.3mf one solid [110.   17.    2.8] mm 14 layers 3806 mm3
+V2/object/curtain/Mask.stl one solid [110.  46.   6.] mm 30 layers 13710 mm3
+V2/object/curtain/Mask.3mf one solid [110.  46.   6.] mm 30 layers 13710 mm3
+V2/object/curtain/Right.stl one solid [26.  28.   6.4] mm 32 layers 1912 mm3
+V2/object/curtain/Right.3mf one solid [26.  28.   6.4] mm 32 layers 1912 mm3
+V2/object/curtain/Sill.stl one solid [110.   7.   2.] mm 10 layers 1533 mm3
+V2/object/curtain/Sill.3mf one solid [110.   7.   2.] mm 10 layers 1533 mm3
+V2/object/score/Easel.stl one solid [76. 87.  6.] mm 30 layers 24135 mm3
+V2/object/score/Easel.3mf one solid [76. 87.  6.] mm 30 layers 24135 mm3
+V2/object/score/Rod.stl one solid [  8.   142.     7.52] mm 38 layers 6961 mm3
+V2/object/score/Rod.3mf one solid [  8.   142.     7.52] mm 38 layers 6961 mm3
+V2/object/score/Round0.stl one solid [48.  60.   1.4] mm 7 layers 3504 mm3
+V2/object/score/Round0.3mf one solid [48.  60.   1.4] mm 7 layers 3504 mm3
+V2/object/score/Round1.stl one solid [48.  60.   1.4] mm 7 layers 3542 mm3
+V2/object/score/Round1.3mf one solid [48.  60.   1.4] mm 7 layers 3542 mm3
+V2/object/score/Round2.stl one solid [48.  60.   1.4] mm 7 layers 3527 mm3
+V2/object/score/Round2.3mf one solid [48.  60.   1.4] mm 7 layers 3527 mm3
+V2/object/score/Round3.stl one solid [48.  60.   1.4] mm 7 layers 3524 mm3
+V2/object/score/Round3.3mf one solid [48.  60.   1.4] mm 7 layers 3524 mm3
+V2/object/planter/Basket.stl one solid [112. 112.  70.] mm 350 layers 114915 mm3
+V2/object/planter/Basket.3mf one solid [112. 112.  70.] mm 350 layers 114915 mm3
+V2/object/planter/ReservoirSleeve.stl one solid [113.2 116.3 110. ] mm 550 layers 198173 mm3
+V2/object/planter/ReservoirSleeve.3mf one solid [113.2 116.3 110. ] mm 550 layers 198173 mm3
+V2/object/cinema/Cheek.stl one solid [96. 70.  6.] mm 30 layers 23239 mm3
+V2/object/cinema/Cheek.3mf one solid [96. 70.  6.] mm 30 layers 23239 mm3
+V2/object/cinema/Drum.stl one solid [31.99 31.99 65.  ] mm 325 layers 41430 mm3
+V2/object/cinema/Drum.3mf one solid [31.99 31.99 65.  ] mm 325 layers 41430 mm3
+V2/object/cinema/Footplate.stl one solid [ 98. 130.   6.] mm 30 layers 76311 mm3
+V2/object/cinema/Footplate.3mf one solid [ 98. 130.   6.] mm 30 layers 76311 mm3
+V2/object/cinema/Handle.stl one solid [17. 49. 25.] mm 125 layers 5674 mm3
+V2/object/cinema/Handle.3mf one solid [17. 49. 25.] mm 125 layers 5674 mm3
+V2/object/cinema/Release.stl one solid [64.  57.   4.2] mm 21 layers 11520 mm3
+V2/object/cinema/Release.3mf one solid [64.  57.   4.2] mm 21 layers 11520 mm3
+V2/object/cinema/Spindle.stl one solid [100.   8.   8.] mm 40 layers 6400 mm3
+V2/object/cinema/Spindle.3mf one solid [100.   8.   8.] mm 40 layers 6400 mm3
+V2/object/dog/End.stl one solid [ 87.  99. 110.] mm 550 layers 124023 mm3
+V2/object/dog/End.3mf one solid [ 87.  99. 110.] mm 550 layers 124023 mm3
+V2/object/dog/Pup.stl one solid [ 97.5 113.   27. ] mm 135 layers 112989 mm3
+V2/object/dog/Pup.3mf one solid [ 97.5 113.   27. ] mm 135 layers 112989 mm3
+V2/object/dog/Tail.stl one solid [ 69.33 100.57  22.  ] mm 110 layers 56369 mm3
+V2/object/dog/Tail.3mf one solid [ 69.33 100.57  22.  ] mm 110 layers 56369 mm3
+V2/object/summit/Cap.stl one solid [18. 18. 10.] mm 50 layers 1425 mm3
+V2/object/summit/Cap.3mf one solid [18. 18. 10.] mm 50 layers 1425 mm3
+V2/object/summit/Sunrise.stl one solid [14.  7.  4.] mm 20 layers 235 mm3
+V2/object/summit/Sunrise.3mf one solid [14.  7.  4.] mm 20 layers 235 mm3
+V2/object/press/Negative.stl one solid [67. 67.  7.] mm 35 layers 29629 mm3
+V2/object/press/Negative.3mf one solid [67. 67.  7.] mm 35 layers 29629 mm3
+V2/object/press/Positive.stl one solid [69. 69. 14.] mm 70 layers 24837 mm3
+V2/object/press/Positive.3mf one solid [69. 69. 14.] mm 70 layers 24837 mm3

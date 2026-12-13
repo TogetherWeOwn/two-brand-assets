@@ -1,0 +1,31 @@
+Code,Design,Surface,Width in,Height in,PPI,Background,Suggested blank
+T01,Save me a seat,Chest,12,16,300,none,#141521
+T02,Night shift,Chest,12,16,300,none,#212530
+T03,Night flight,Chest,12,16,300,none,#19373d
+T04,Climb club,Chest,12,16,300,none,#f8eaca
+T05,Slow league,Chest,12,16,300,none,#e9e4d7
+T06,Side B,Chest,12,16,300,none,#3a2f50
+T07,Ramen run,Chest,12,16,300,none,#f9e7bc
+T08,Wild card,Chest,12,16,300,none,#1b2f48
+T09,Back in five,Chest,12,16,300,none,#141521
+T10,Duet,Chest,12,16,300,none,#f8f2df
+H01,Meet at the pin,Back,12,16,300,none,#19373d
+H02,Spectator,Back,12,16,300,none,#362a4d
+H03,Gate 02,Back,12,16,300,none,#25364a
+H04,Reserves,Back,12,16,300,none,#70304a
+H05,Still up?,Back,12,16,300,none,#141521
+H06,Late bloomer,Back,12,16,300,none,#274f43
+H07,No fast travel,Back,12,16,300,none,#e4c19e
+H08,Deep cuts,Back,12,16,300,none,#111a3a
+H09,Support,Back,12,16,300,none,#802a3d
+H10,Good night. Again?,Back,12,16,300,none,#382951
+P01,Night service,Desk mat,32,16,150,#0b2340,
+P02,Mana refill,11 oz wrap,8.5,3.5,300,#141521,
+P03,Save file,Journal front,5.75,8,300,#a13e37,
+P04,Extra slots,Tote face,12,12,300,none,natural
+P05,Rest islands,Throw,60,50,150,#193d42,
+P06,Going up?,Case back,3.5,7,300,#36374a,
+P07,Find the host,Puzzle,14,10,300,#ffb853,
+P08,"Ping, pong",Sock shaft,4,9,300,#2653aa,
+P09,Pause here,Bookmark,2,6,300,#2653aa,
+P10,Mic check,Die cut,4,4,300,none,

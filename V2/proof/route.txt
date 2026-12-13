@@ -1,0 +1,1 @@
+4 perimeters, 8 mm ball, 0.35 mm extra radial clearance, 0.2 mm grid. Start at X +59 mm, Y 0. Center reachable.
