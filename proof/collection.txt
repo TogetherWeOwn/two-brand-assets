@@ -1,0 +1,30 @@
+Relay   1 animation   22 meshes   180 poses   max transform error 0.0000016
+Fold   1 animation   22 meshes   180 poses   max transform error 0.0000010
+Perihelion   1 animation   22 meshes   180 poses   max transform error 0.0000018
+Foundry   1 animation   22 meshes   180 poses   max transform error 0.0000010
+Overclock   1 animation   22 meshes   180 poses   max transform error 0.0000009
+Singularity   1 animation   22 meshes   180 poses   max transform error 0.0000007
+Resonance   1 animation   22 meshes   180 poses   max transform error 0.0000008
+Frostbite   1 animation   22 meshes   180 poses   max transform error 0.0000013
+Assembly   1 animation   22 meshes   180 poses   max transform error 0.0000010
+Afterimage   1 animation   22 meshes   180 poses   max transform error 0.0000011
+Deepwater   1 animation   22 meshes   180 poses   max transform error 0.0000013
+Voxel   1 animation   22 meshes   180 poses   max transform error 0.0000007
+Eclipse   1 animation   22 meshes   180 poses   max transform error 0.0000014
+Singularity FX reopened   1 meshes   frames 1 to 72
+Frostbite FX reopened   1 meshes   frames 3 to 80
+Assembly FX reopened   72 meshes   frames 1 to 67
+Voxel FX reopened   1 meshes   frames 13 to 62
+KeyTag   assembled GLB in mm   [48.  48.   4.2]
+Medallion   assembled GLB in mm   [98.  98.   4.6]
+DeskPlate   assembled GLB in mm   [176.   113.43   4.6 ]
+headphone   assembled GLB in mm   [144. 112. 208.]
+controller   assembled GLB in mm   [150. 106.  82.]
+phone   assembled GLB in mm   [ 94.   90.  100.2]
+coasters   assembled GLB in mm   [110. 110.  30.]
+organizer   assembled GLB in mm   [182. 108.  77.]
+lamp   assembled GLB in mm   [156.  156.   35.8]
+trophy   assembled GLB in mm   [128.  72. 186.]
+cables   assembled GLB in mm   [158.   55.   15.2]
+chest   assembled GLB in mm   [134.  94.  62.]
+sculpture   assembled GLB in mm   [152.  63. 169.]

@@ -1,0 +1,10 @@
+Foundry   22 meshes   9 checked poses   maximum matrix element error 0.0000007
+Overclock   22 meshes   9 checked poses   maximum matrix element error 0.0000007
+Singularity   22 meshes   9 checked poses   maximum matrix element error 0.0000004
+Resonance   22 meshes   9 checked poses   maximum matrix element error 0.0000005
+Frostbite   22 meshes   9 checked poses   maximum matrix element error 0.0000007
+Assembly   22 meshes   9 checked poses   maximum matrix element error 0.0000006
+Afterimage   22 meshes   9 checked poses   maximum matrix element error 0.0000007
+Deepwater   22 meshes   9 checked poses   maximum matrix element error 0.0000007
+Voxel   22 meshes   9 checked poses   maximum matrix element error 0.0000005
+Eclipse   22 meshes   9 checked poses   maximum matrix element error 0.0000012

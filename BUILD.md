@@ -61,3 +61,36 @@ python src/physical.py --check-only
 The frame report compares the alpha silhouette of the closing pose with the corresponding transparent merch image. IoU is the overlapping area divided by the combined area. Sampling, antialiasing and edge rounding affect this pixel measure. The separate import report measures geometry before rasterization.
 
 The checks cover the supplied files in Blender and PrusaSlicer. They do not establish native Adobe compatibility, rendering in a particular game engine, printer tolerances or placement on a specific Printify product.
+
+## Build studies 04 to 13 and the full review set
+
+Use the environment above and install the DejaVu Sans fonts in the standard Ubuntu directory. Keep the first three videos and the original print and merch files in place. Start at the repository root. The following commands overwrite the generated files.
+
+```bash
+set -e
+mkdir -p .cache
+python src/objects.py
+python src/objects.py --verify > proof/desk-slicing.txt
+python src/catalog.py > .cache/products.log
+grep '^PRODUCT' .cache/products.log > proof/desk-imports.txt
+python src/guide.py
+python src/series.py
+shots="Foundry Overclock Singularity Resonance Frostbite Assembly Afterimage Deepwater Voxel Eclipse"
+for shot in $shots
+do
+    python src/render.py "$shot"
+done
+python src/hold.py
+python src/inspect_frames.py $shots > proof/series-frames.txt
+python src/practical.py
+python src/score.py
+python src/looks.py --test
+python src/looks.py
+python src/review.py
+python src/verify_collection.py
+cp ../TWO-13.mp4 ../TWO-Print-Guide.pdf proof/
+```
+
+For one shot, pass its name to series.py, render.py, hold.py and looks.py. Rebuild the matching effects pass with practical.py for Singularity, Frostbite, Assembly or Voxel. The scores go in .cache as stereo WAV files. The compositor uses the first 141 frames, including a 16-sample closing plate. It holds that frame through frame 180. The test sheet is .cache/looks.jpg.
+
+The guide and reel generators write one directory above the repository. The final copy command puts both in proof for distribution. Run verify_collection.py against existing scenes and GLBs without rendering to check the files independently.

@@ -1,0 +1,10 @@
+Foundry blank or clipped frames [] mask IoU 0.98567 mean RGB error 0.256 of 255
+Overclock blank or clipped frames [] mask IoU 0.98567 mean RGB error 0.256 of 255
+Singularity blank or clipped frames [] mask IoU 0.98567 mean RGB error 0.256 of 255
+Resonance blank or clipped frames [] mask IoU 0.98567 mean RGB error 0.256 of 255
+Frostbite blank or clipped frames [] mask IoU 0.98567 mean RGB error 0.256 of 255
+Assembly blank or clipped frames [] mask IoU 0.98567 mean RGB error 0.256 of 255
+Afterimage blank or clipped frames [] mask IoU 0.98567 mean RGB error 0.256 of 255
+Deepwater blank or clipped frames [] mask IoU 0.98567 mean RGB error 0.256 of 255
+Voxel blank or clipped frames [] mask IoU 0.98567 mean RGB error 0.256 of 255
+Eclipse blank or clipped frames [] mask IoU 0.98567 mean RGB error 0.256 of 255

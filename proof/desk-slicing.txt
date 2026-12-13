@@ -1,0 +1,36 @@
+prints/Desk/cables/Comb.stl one solid [158.   55.   15.2] mm 76 layers 108231 mm3
+prints/Desk/cables/Comb.3mf one solid [158.   55.   15.2] mm 76 layers 108231 mm3
+prints/Desk/chest/Case.stl one solid [134.  94.  58.] mm 290 layers 140295 mm3
+prints/Desk/chest/Case.3mf one solid [134.  94.  58.] mm 290 layers 140295 mm3
+prints/Desk/chest/Cover.stl one solid [134.  94.  10.] mm 50 layers 54870 mm3
+prints/Desk/chest/Cover.3mf one solid [134.  94.  10.] mm 50 layers 54870 mm3
+prints/Desk/coasters/Caddy.stl one solid [110. 110.  30.] mm 150 layers 62991 mm3
+prints/Desk/coasters/Caddy.3mf one solid [110. 110.  30.] mm 150 layers 62991 mm3
+prints/Desk/coasters/Coaster.stl one solid [96.   95.99  5.  ] mm 25 layers 33898 mm3
+prints/Desk/coasters/Coaster.3mf one solid [96.   95.99  5.  ] mm 25 layers 33898 mm3
+prints/Desk/controller/Cradle.stl one solid [76. 79. 10.] mm 50 layers 37190 mm3
+prints/Desk/controller/Cradle.3mf one solid [76. 79. 10.] mm 50 layers 37190 mm3
+prints/Desk/controller/Plinth.stl one solid [150.  106.   13.2] mm 66 layers 173384 mm3
+prints/Desk/controller/Plinth.3mf one solid [150.  106.   13.2] mm 66 layers 173384 mm3
+prints/Desk/headphone/Foot.stl one solid [144. 112.  14.] mm 70 layers 212058 mm3
+prints/Desk/headphone/Foot.3mf one solid [144. 112.  14.] mm 70 layers 212058 mm3
+prints/Desk/headphone/Saddle.stl one solid [100.  58.  14.] mm 70 layers 70742 mm3
+prints/Desk/headphone/Saddle.3mf one solid [100.  58.  14.] mm 70 layers 70742 mm3
+prints/Desk/headphone/Spine.stl one solid [ 68.  201.   13.2] mm 66 layers 102457 mm3
+prints/Desk/headphone/Spine.3mf one solid [ 68.  201.   13.2] mm 66 layers 102457 mm3
+prints/Desk/lamp/Housing.stl one solid [156. 156.  34.] mm 170 layers 136948 mm3
+prints/Desk/lamp/Housing.3mf one solid [156. 156.  34.] mm 170 layers 136948 mm3
+prints/Desk/lamp/LightFace.stl one solid [149.99 150.     5.8 ] mm 29 layers 85997 mm3
+prints/Desk/lamp/LightFace.3mf one solid [149.99 150.     5.8 ] mm 29 layers 85997 mm3
+prints/Desk/organizer/Valet.stl one solid [182. 108.  77.] mm 385 layers 207581 mm3
+prints/Desk/organizer/Valet.3mf one solid [182. 108.  77.] mm 385 layers 207581 mm3
+prints/Desk/phone/Dock.stl one solid [ 94.   90.  100.2] mm 501 layers 175280 mm3
+prints/Desk/phone/Dock.3mf one solid [ 94.   90.  100.2] mm 501 layers 175280 mm3
+prints/Desk/sculpture/Orbit.stl one solid [152. 166.  14.] mm 70 layers 179998 mm3
+prints/Desk/sculpture/Orbit.3mf one solid [152. 166.  14.] mm 70 layers 179998 mm3
+prints/Desk/sculpture/Pedestal.stl one solid [152.  63.  13.] mm 65 layers 118231 mm3
+prints/Desk/sculpture/Pedestal.3mf one solid [152.  63.  13.] mm 65 layers 118231 mm3
+prints/Desk/trophy/Laurel.stl one solid [128. 173.  12.] mm 60 layers 128097 mm3
+prints/Desk/trophy/Laurel.3mf one solid [128. 173.  12.] mm 60 layers 128097 mm3
+prints/Desk/trophy/Podium.stl one solid [112.  72.  29.] mm 145 layers 144381 mm3
+prints/Desk/trophy/Podium.3mf one solid [112.  72.  29.] mm 145 layers 144381 mm3

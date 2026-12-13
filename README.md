@@ -2,6 +2,16 @@
 
 Private source library and motion studies for review · December 13, 2026
 
+[Watch the 13 chapter reel](proof/TWO-13.mp4) · [Print guide](proof/TWO-Print-Guide.pdf) · [All scenes and print parts](COLLECTION.md)
+
+Download the MP4 for sound and chapters. The first new study starts at 00:22.5. Each row below shows one shot in reel order. All 13 are review copies.
+
+![Power, transformation, three letter cues and Logo 1](proof/All-motion.jpg)
+
+![The 13 print designs](proof/Collection.jpg)
+
+## First three studies
+
 [Relay](motion/Relay.mp4) · [Fold](motion/Fold.mp4) · [Perihelion](motion/Perihelion.mp4) · [Compare six frames](proof/Sequence.jpg)
 
 **Relay** turns three curved pieces of the power ring inward. Light picks out the T, then the W, then the O. **Fold** uses the original black artwork, staggered hinges and shadows. **Perihelion** pulls the ring into a point of light and spins it back out. Each study has its own synthesized stereo track.
@@ -17,7 +27,7 @@ Private source library and motion studies for review · December 13, 2026
 | 3D printer | [Key tag](prints/KeyTag.3mf), [medallion](prints/Medallion.3mf) or [desk plate](prints/DeskPlate.3mf) | Use the STEP solids in CAD or adjust the dimensions in [physical.py](src/physical.py). |
 | Vinyl or laser | [Cutting profiles](cut) | Use the closed DXF polylines or filled SVG outlines. |
 
-## Edit a shot
+## Edit one of the first three shots
 
 Open the scene in Blender and press Numpad 0 for camera view if needed. Use rendered mode for the animated materials. The scene renders the moving foreground with transparency. [finish.py](src/finish.py) adds the backgrounds, shadows, glow and particle effects. [sound.py](src/sound.py) creates the audio. The MP4 combines these layers.
 
@@ -41,7 +51,7 @@ Use **night** on dark surfaces and **day** on light surfaces. Both retain the or
 
 The transparent sRGB PNGs are 4,800 pixels wide with a small clear margin. At 300 pixels per inch the canvas spans 16 inches. Use a vector for larger output. Select a product and provider in Printify, check its print area and bleed, then preview placement on the actual garment color. These are general artwork files. No product template, embroidery digitization, sample order or storefront listing is included. [Printify file guidance](https://help.printify.com/hc/en-us/articles/4483617936657-What-type-of-print-files-does-Printify-require)
 
-## Make a physical sample
+## Make one of the first three samples
 
 ![Simulated two-color print of the three STL files](proof/Prints.png)
 
@@ -61,4 +71,4 @@ Cut files are 80 mm wide for the icon and 240 mm for the full logo. The T is a s
 
 [Rebuild instructions](BUILD.md) · [Import checks](proof/imports.txt) · [Animation checks](proof/game.txt) · [Slice checks](proof/slicing.txt) · [Artwork checks](proof/artwork.txt) · [Video checks](proof/video.txt)
 
-The original artwork comes from Together_We_Own_Final_Files.zip. The code creates the new animation without Adobe project files or external footage. Rick retains approval over changes to the logo, icon and colors. The three studies are review copies.
+The original artwork comes from Together_We_Own_Final_Files.zip. The code creates the new animation without Adobe project files or external footage. Rick retains approval over changes to the logo, icon and colors. See [the full collection](COLLECTION.md) for studies 04 to 13.

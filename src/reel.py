@@ -13,7 +13,7 @@ def check(path, count):
             ["ffprobe", "-v", "error", "-show_streams", "-of", "json", path]
         )
     )
-    v, a = info["streams"]
+    v, a = [s for s in info["streams"] if s["codec_type"] in ("video", "audio")]
     assert v["width"] == 1280 and v["height"] == 720 and v["r_frame_rate"] == "24/1"
     assert a["channels"] == 2 and a["sample_rate"] == "48000"
     audio = np.frombuffer(

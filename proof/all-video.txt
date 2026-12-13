@@ -1,0 +1,15 @@
+Relay.mp4  180 decoded frames  7.5 s  stereo 48 kHz  peak 0.770
+Fold.mp4  180 decoded frames  7.5 s  stereo 48 kHz  peak 0.770
+Perihelion.mp4  180 decoded frames  7.5 s  stereo 48 kHz  peak 0.784
+Foundry.mp4  180 decoded frames  7.5 s  stereo 48 kHz  peak 0.762
+Overclock.mp4  180 decoded frames  7.5 s  stereo 48 kHz  peak 0.762
+Singularity.mp4  180 decoded frames  7.5 s  stereo 48 kHz  peak 0.794
+Resonance.mp4  180 decoded frames  7.5 s  stereo 48 kHz  peak 0.761
+Frostbite.mp4  180 decoded frames  7.5 s  stereo 48 kHz  peak 0.811
+Assembly.mp4  180 decoded frames  7.5 s  stereo 48 kHz  peak 0.748
+Afterimage.mp4  180 decoded frames  7.5 s  stereo 48 kHz  peak 0.762
+Deepwater.mp4  180 decoded frames  7.5 s  stereo 48 kHz  peak 0.759
+Voxel.mp4  180 decoded frames  7.5 s  stereo 48 kHz  peak 0.755
+Eclipse.mp4  180 decoded frames  7.5 s  stereo 48 kHz  peak 0.760
+TWO-13.mp4  2340 decoded frames  97.5 s  stereo 48 kHz  peak 0.840
+13 chapter starts, labels and opening samples verified
