@@ -1,0 +1,7 @@
+bpy==4.5.3
+numpy==1.26.4
+scipy==1.17.1
+shapely==2.2.0
+svgpathtools==1.8.0
+cairosvg==2.9.1
+pillow==13.0.0
