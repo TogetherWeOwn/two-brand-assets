@@ -59,4 +59,4 @@ People can't buy what they don't know exists. Count how many people had a chance
 - Lesson for the next product:
 - Decision:
 
-`Decision` is `keep`, `promote`, `improve` or `retire`.
+`Decision` is `keep`, `promote`, `improve` or `retire`. To retire a product, write `People who saw it` as one positive whole number, such as `1,200`, with no other words.

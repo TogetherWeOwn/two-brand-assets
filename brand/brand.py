@@ -12,6 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 STAGES = {"show": 1, "production": 3, "launch": 4}
 DECISIONS = {"keep", "promote", "improve", "retire"}
+COUNT = r"[1-9][0-9]*|[1-9][0-9]{0,2}(,[0-9]{3})+"
 
 
 class Failed(Exception):
@@ -253,9 +254,9 @@ def review(root, text, stage):
     if stage == "launch":
         if fields.get("Decision") not in DECISIONS:
             problems.append(f"Decision must be one of {sorted(DECISIONS)}")
-        seen = fields.get("People who saw it", "").replace(",", "")
-        if fields.get("Decision") == "retire" and not re.match(r"[1-9]\d*", seen):
-            problems.append("Count the people who saw it before you retire it")
+        seen = fields.get("People who saw it", "")
+        if fields.get("Decision") == "retire" and not re.fullmatch(COUNT, seen):
+            problems.append("People who saw it must be one positive whole number before you retire it")
     return problems
 
 

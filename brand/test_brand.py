@@ -183,8 +183,16 @@ class Review(unittest.TestCase):
         self.assertIn("H05 is held in brand/defaults.json", self.problems("production", "H05", Garment_colors="black"))
 
     def test_retiring_a_product_needs_its_audience_count(self):
-        self.assertTrue(self.problems("launch", "T01", Decision="retire", People_who_saw_it="n/a"))
-        self.assertEqual(self.problems("launch", "T01", Decision="retire", People_who_saw_it="1,200"), [])
+        rejected = ["n/a", "0", "0,100", "-5", "1.5", "1,2", "12,00", "1 200", "100+", "10-20", "about 40", "40 people", "1 person or maybe none"]
+        for count in rejected:
+            with self.subTest(count):
+                self.assertEqual(
+                    self.problems("launch", "T01", Decision="retire", People_who_saw_it=count),
+                    ["People who saw it must be one positive whole number before you retire it"],
+                )
+        for count in ("1", "40", "1200", "1,200", "1,200,000"):
+            with self.subTest(count):
+                self.assertEqual(self.problems("launch", "T01", Decision="retire", People_who_saw_it=count), [])
 
 
 if __name__ == "__main__":
