@@ -1,0 +1,49 @@
+{
+  "logo": {
+    "applies_to": ["TWO Gaming LLC", "TWO web", "TWO bot"],
+    "source": "Together_We_Own_Final_Files, logo and icon 1",
+    "mark": "Logo",
+    "background": "dark",
+    "files": {
+      "Icon": {
+        "dark": {"svg": "merch/Icon-night.svg", "original": "originals/Together We Own_Icon 1 - dark  background.svg"},
+        "light": {"svg": "merch/Icon-day.svg", "original": "originals/Together We Own_Icon 1 - White background.svg"}
+      },
+      "Logo": {
+        "dark": {"svg": "merch/Logo-night.svg", "original": "originals/Together We Own_Logo 1 - Dark background.svg"},
+        "light": {"svg": "merch/Logo-day.svg", "original": "originals/Together We Own_Logo 1 - White background.svg"}
+      }
+    }
+  },
+  "approval": {
+    "approver": "Rick",
+    "colors": ["#5701AE", "#FF0E52", "#FF9C36", "#0C0C0C", "#F7F7F7"],
+    "locks": ["proof/originals.sha256", "brand/approved.sha256"],
+    "folders": ["originals", "merch", "cut", "V2/brand"],
+    "approvals": [
+      {"by": "Rick", "date": "2026-12-13", "covers": "Logo 1, Icon 1 and their colors as the default", "locks_sha256": "cbb47ee748fa8afc64625ffd2d7e7b4fc8ae62bccea147e65e621536884c4345"}
+    ]
+  },
+  "animation": {
+    "power_pose": ["Left", "Right", "Bow", "Stem"],
+    "parts": 22,
+    "letter_cues": {"Together": 70, "We": 87, "Own": 105},
+    "final_logo_frame": 141
+  },
+  "signature": {
+    "no_logo": ["V2/design/H05.svg"],
+    "held": ["V2/design/H05.svg"]
+  },
+  "responses": ["I love it.", "I'd use it.", "I wouldn't put our name on it."],
+  "hoodie": {"concepts": "H[0-9]{2}", "colors_without_test": ["black", "white"]},
+  "concepts": {
+    "T06": {"Example scene": "Listening to music together"},
+    "T07": {"Example scene": "A gamer saying \"BRB, gotta get me something to eat.\""},
+    "P02": {"Mockup": "Real mockup on a real mug"},
+    "H05": {"Front": "Full-color logo", "Back": "No logo"},
+    "Room for one?": {
+      "Voice-free cut": "Keep it, with clear speakers",
+      "Voiced cut": "Real voices and Discord handles from real members"
+    }
+  }
+}

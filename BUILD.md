@@ -94,3 +94,31 @@ cp ../TWO-13.mp4 ../TWO-Print-Guide.pdf proof/
 For one shot, pass its name to series.py, render.py, hold.py and looks.py. Rebuild the matching effects pass with practical.py for Singularity, Frostbite, Assembly or Voxel. The scores go in .cache as stereo WAV files. The compositor uses the first 141 frames, including a 16-sample closing plate. It holds that frame through frame 180. The test sheet is .cache/looks.jpg.
 
 The guide and reel generators write one directory above the repository. The final copy command puts both in proof for distribution. Run verify_collection.py against existing scenes and GLBs without rendering to check the files independently.
+
+## Check the brand rules
+
+These commands need Python 3.10 or later and no packages. None of them changes a file.
+
+```bash
+python brand/brand.py check
+python -m unittest discover -s brand
+```
+
+The check prints one line per test. It exits with an error if the default logo, an approved logo file, a source file or a signature breaks a rule. A `HELD` design breaks a rule that is already recorded in [defaults.json](brand/defaults.json). It cannot pass a production review until corrected artwork replaces it and you remove its hold.
+
+| Task | Command |
+| --- | --- |
+| Print the default logo file | `python brand/brand.py logo` |
+| Print the icon for a light background | `python brand/brand.py logo Icon light` |
+| Check that an SVG in another project carries Logo 1 or Icon 1 | `python brand/brand.py match path/to/logo.svg` |
+| Start a review sheet with the concept's fixed answers | `python brand/brand.py sheet T06 > T06.md` |
+| Check a sheet before Rick sees it | `python brand/brand.py review T06.md show` |
+| Check a sheet before production or after launch | `python brand/brand.py review T06.md production` or `launch` |
+
+Rick approves every change to the logo, icon or colors. After he approves one, follow these steps:
+
+1. Update the hash in [approved.sha256](brand/approved.sha256) or [originals.sha256](proof/originals.sha256).
+2. Run the check. It prints the new lock value.
+3. Add an entry with Rick's approval, its date and that value to `approvals` in [defaults.json](brand/defaults.json).
+
+[rules.json](brand/rules.json) keeps each of the 22 rules word for word. `covered_by` names the default, check or review field that carries the rule. The check fails if one of those names no longer exists.

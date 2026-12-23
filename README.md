@@ -69,6 +69,12 @@ The 3MF and STL files contain geometry. Select your own machine and filament pro
 
 Cut files are 80 mm wide for the icon and 240 mm for the full logo. The T is a single outline. Use transfer tape to register separate pieces. The counters and detached strokes need a backing for a rigid sign. Set kerf and tooling for your material.
 
+## Brand defaults and review
+
+[Defaults](brand/defaults.json) · [Rules](brand/rules.json) · [Review sheet](brand/REVIEW.md) · [Commands](BUILD.md#check-the-brand-rules)
+
+Logo 1 is the default for all TWO Gaming LLC branding, including TWO web and TWO bot. H05 is held. Its back artwork still carries a logo, and this library has no front artwork for it.
+
 ## Source and verification
 
 [Rebuild instructions](BUILD.md) · [Import checks](proof/imports.txt) · [Animation checks](proof/game.txt) · [Slice checks](proof/slicing.txt) · [Artwork checks](proof/artwork.txt) · [Video checks](proof/video.txt)

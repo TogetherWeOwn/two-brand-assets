@@ -1,0 +1,210 @@
+[
+  {
+    "id": 1,
+    "rule": "Use logo/icon 1 from Together_We_Own_Final_Files by default for all TWO Gaming LLC branding, including TWO web and TWO bot.",
+    "source": "2026-12-13, branding instructions",
+    "covered_by": [
+      "defaults:logo",
+      "check:default_logo"
+    ]
+  },
+  {
+    "id": 2,
+    "rule": "Get Rick's review and approval before changing the logo, icon or colors used.",
+    "source": "2026-12-13, branding instructions",
+    "covered_by": [
+      "defaults:approval",
+      "check:approval_lock"
+    ]
+  },
+  {
+    "id": 3,
+    "rule": "Suggest changes to Rick when they come up.",
+    "source": "2026-12-13, branding instructions",
+    "covered_by": [
+      "review:Suggested changes to the logo, icon or colors"
+    ]
+  },
+  {
+    "id": 4,
+    "rule": "For the TWO power logo animation, start with a power logo, turn it into the final logo and subtly show the T, W and O in Together We Own.",
+    "source": "2026-12-13, branding instructions",
+    "covered_by": [
+      "defaults:animation",
+      "check:power_animation",
+      "review:Preview"
+    ]
+  },
+  {
+    "id": 5,
+    "rule": "Create editable source code, reusable primitives, actual assets and real 3D models for future projects, including other videos, games and apps such as Blender. Don't just generate an MP4 file.",
+    "source": "2026-12-13, branding instructions",
+    "covered_by": [
+      "check:source_files"
+    ]
+  },
+  {
+    "id": 6,
+    "rule": "For the TWO asset library, include source files that can be loaded into a 3D printer and printed, and any other source files that would be beneficial for creating merch at a print-on-demand service like Printify.",
+    "source": "2026-12-13, branding instructions",
+    "covered_by": [
+      "check:source_files"
+    ]
+  },
+  {
+    "id": 7,
+    "rule": "Let Rick know as you work if you need something for this project that you can't get yourself, especially if having access would allow you to do a better job.",
+    "source": "2026-12-13, branding instructions",
+    "covered_by": [
+      "review:Needed from Rick"
+    ]
+  },
+  {
+    "id": 8,
+    "rule": "Treat transformation, discovering the letters and details like materials, movement, lighting and depth as things Rick likes that aren't needed in every scenario. Keep the specific power logo brief in rule 4.",
+    "source": "2026-12-13, creative review comments",
+    "covered_by": [
+      "review:Details Rick likes that help here"
+    ]
+  },
+  {
+    "id": 9,
+    "rule": "Preserve the purpose. Establish what we're creating, who it's for and where someone would use it. Give me freedom over how to accomplish that. Make sure it makes sense and feels like it belongs to TWO.",
+    "source": "2026-12-13, creative review comments",
+    "covered_by": [
+      "review:Purpose",
+      "review:Audience",
+      "review:Where they use it",
+      "review:Why it belongs to TWO"
+    ]
+  },
+  {
+    "id": 10,
+    "rule": "For print on demand and other products we can sell, consider what's actually marketable and what people want. Don't limit designs to what Rick personally likes.",
+    "source": "2026-12-13, creative review comments",
+    "covered_by": [
+      "review:Why this audience would buy it"
+    ]
+  },
+  {
+    "id": 11,
+    "rule": "Always sign the work with TWO. Sometimes the goal is to have the logo prominent. Sometimes the art is the point and the logo should be subtle, like an artist's signature.",
+    "source": "2026-12-13, creative review comments",
+    "covered_by": [
+      "check:signature",
+      "review:Signature"
+    ]
+  },
+  {
+    "id": 12,
+    "rule": "Keep the ideas cut from the shortlist available for Rick to see if he asks.",
+    "source": "2026-12-13, creative review comments",
+    "covered_by": [
+      "review:Ideas cut from the shortlist"
+    ]
+  },
+  {
+    "id": 13,
+    "rule": "Show Rick representative frames, motion tests or realistic mockups before investing in an entire production run.",
+    "source": "2026-12-13, creative review comments",
+    "covered_by": [
+      "review:Preview"
+    ]
+  },
+  {
+    "id": 14,
+    "rule": "Make quality products and content that somebody in the target audience would like. Don't arbitrarily cut something they might like and potentially purchase because Rick wouldn't choose it for himself.",
+    "source": "2026-12-13, creative review comments",
+    "covered_by": [
+      "review:Why this audience would buy it",
+      "review:Ideas cut from the shortlist"
+    ]
+  },
+  {
+    "id": 15,
+    "rule": "Give Rick three ways to respond to creative work. “I love it.” “I’d use it.” “I wouldn’t put our name on it.” Separately identify promising ideas that need refinement.",
+    "source": "2026-12-13 22:08 UTC, review approach",
+    "covered_by": [
+      "defaults:responses",
+      "review:Response",
+      "review:Promising but needs refinement"
+    ]
+  },
+  {
+    "id": 16,
+    "rule": "Examine comparable products, customer reviews, search demand and purchasing trends. Identify underserved audiences and opportunities. Develop original concepts informed by those findings. Evaluate realistic selling prices, production costs and margins. Test promising designs with their intended audience. Use actual purchasing behavior to inform future collections. Leave room for experiments.",
+    "source": "2026-12-13 22:08 UTC, review approach",
+    "covered_by": [
+      "review:Comparable products",
+      "review:Customer reviews",
+      "review:Search demand",
+      "review:Purchasing trends",
+      "review:Underserved audience or opportunity",
+      "review:Original idea from these findings",
+      "review:Selling price",
+      "review:Production cost",
+      "review:Margin",
+      "review:Audience test",
+      "review:Experiment",
+      "review:Purchases"
+    ]
+  },
+  {
+    "id": 17,
+    "rule": "Once products are available for purchase, analyze the data to help create better products and promote current products that are doing well. Keep in mind that people can’t buy what they don’t know exists. Don’t assume a product is bad because it doesn’t sell initially. Check how many people had a chance to see it.",
+    "source": "2026-12-13 22:08 UTC, review approach",
+    "covered_by": [
+      "review:People who saw it",
+      "review:Purchases",
+      "review:Promotion",
+      "review:Lesson for the next product",
+      "review:Decision"
+    ]
+  },
+  {
+    "id": 18,
+    "rule": "For the Volume 2 merchandise review, share an example scene you would try for each concept, as with H05. Show T06 as listening to music together and T07 as a gamer saying “BRB, gotta get me something to eat.”",
+    "source": "2026-12-13 22:28 UTC, Volume 2 scenes",
+    "covered_by": [
+      "defaults:concepts",
+      "review:Example scene"
+    ]
+  },
+  {
+    "id": 19,
+    "rule": "Keep the voice-free cut of Room for one? with clear speakers. For the voiced version, use real voices and Discord handles from real members.",
+    "source": "2026-12-13 22:28 UTC, corrected 23:02 UTC",
+    "covered_by": [
+      "defaults:concepts"
+    ]
+  },
+  {
+    "id": 20,
+    "rule": "For P02, make it a real mockup on a real mug.",
+    "source": "2026-12-13 23:02 UTC, corrections",
+    "covered_by": [
+      "defaults:concepts"
+    ]
+  },
+  {
+    "id": 21,
+    "rule": "Confirm and test the actual hoodie colors and make sure they work well, or stick with black or white. Remember that a lot of apparel can have a design on the front and back.",
+    "source": "2026-12-13 23:02 UTC, corrections",
+    "covered_by": [
+      "defaults:hoodie",
+      "review:Garment colors",
+      "review:Color test",
+      "review:Front and back"
+    ]
+  },
+  {
+    "id": 22,
+    "rule": "For H05 “Still up?”, keep the full-color logo on the front and remove the logo completely from the back.",
+    "source": "2026-12-14, H05 correction",
+    "covered_by": [
+      "defaults:concepts",
+      "defaults:signature",
+      "check:signature"
+    ]
+  }
+]
