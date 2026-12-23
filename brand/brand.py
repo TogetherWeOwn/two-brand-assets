@@ -80,14 +80,20 @@ def approval_lock(root):
     }
     require(present == set(locked), f"unlocked or missing: {sorted(present ^ set(locked))}")
     changed = [n for n, h in locked.items() if sha256((root / n).read_bytes()).hexdigest() != h]
-    require(not changed, f"changed without {a['approver']}'s approval: {changed}")
+    require(not changed, f"differ from the lock: {changed}")
     current = sha256(b"".join((root / f).read_bytes() for f in a["locks"])).hexdigest()
+    if not a["approvals"]:
+        require(
+            a["baseline"]["locks_sha256"] == current,
+            f"locks {current} differ from the baseline and need {a['approver']}'s approval",
+        )
+        return f"{len(locked)} logo files match the baseline at {a['baseline']['commit']}. No approval recorded"
     latest = a["approvals"][-1]
     require(
         latest["by"] == a["approver"] and latest["locks_sha256"] == current,
         f"no approval from {a['approver']} for locks {current}",
     )
-    return f"{len(locked)} logo files match the approval of {latest['date']}"
+    return f"{len(locked)} logo files match the change {latest['by']} approved on {latest['date']}"
 
 
 def scales(glb):

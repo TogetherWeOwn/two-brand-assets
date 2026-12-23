@@ -54,13 +54,39 @@ class Library(unittest.TestCase):
         self.assert_fails("default_logo")
         self.assert_fails("approval_lock")
 
-    def test_new_lock_needs_a_new_approval(self):
+    def relock_changed_logo(self):
         self.edit("merch/Logo-ink.svg", "#0C0C0C", "#0D0D0D")
-        lock = self.root / "brand/approved.sha256"
+        lock = self.root / "brand/locked.sha256"
         old = next(line for line in lock.read_text().splitlines() if line.endswith("merch/Logo-ink.svg"))
         new = brand.sha256((self.root / "merch/Logo-ink.svg").read_bytes()).hexdigest()
-        self.edit("brand/approved.sha256", old, f"{new}  merch/Logo-ink.svg")
+        self.edit("brand/locked.sha256", old, f"{new}  merch/Logo-ink.svg")
+        locks = [self.root / "proof/originals.sha256", lock]
+        return brand.sha256(b"".join(f.read_bytes() for f in locks)).hexdigest()
+
+    def approve(self, by, digest):
+        entry = {"by": by, "date": "2030-01-02", "covers": "test", "locks_sha256": digest}
+        self.edit("brand/defaults.json", '"approvals": []', f'"approvals": [{json.dumps(entry)}]')
+
+    def test_baseline_claims_no_approval(self):
+        self.assertEqual(json.loads((brand.ROOT / "brand/defaults.json").read_text())["approval"]["approvals"], [])
+        self.assertIn("No approval recorded", brand.approval_lock(self.root))
+
+    def test_changed_logo_without_approval(self):
+        self.relock_changed_logo()
         self.assert_fails("approval_lock")
+
+    def test_changed_logo_approved_by_someone_else(self):
+        self.approve("Someone else", self.relock_changed_logo())
+        self.assert_fails("approval_lock")
+
+    def test_approval_of_a_different_change(self):
+        self.relock_changed_logo()
+        self.approve("Rick", "0" * 64)
+        self.assert_fails("approval_lock")
+
+    def test_changed_logo_approved_by_rick(self):
+        self.approve("Rick", self.relock_changed_logo())
+        self.assertIn("Rick approved on 2030-01-02", brand.approval_lock(self.root))
 
     def test_unapproved_logo_file(self):
         (self.root / "merch/Logo-neon.svg").write_text("<svg xmlns='http://www.w3.org/2000/svg'/>")

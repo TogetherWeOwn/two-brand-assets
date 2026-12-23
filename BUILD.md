@@ -104,7 +104,7 @@ python brand/brand.py check
 python -m unittest discover -s brand
 ```
 
-The check prints one line per test. It exits with an error if the default logo, an approved logo file, a source file or a signature breaks a rule. A `HELD` design breaks a rule that is already recorded in [defaults.json](brand/defaults.json). It cannot pass a production review until corrected artwork replaces it and you remove its hold.
+The check prints one line per test. It exits with an error if the default logo, a locked logo file, a source file or a signature breaks a rule. A `HELD` design breaks a rule that is already recorded in [defaults.json](brand/defaults.json). It cannot pass a production review until corrected artwork replaces it and you remove its hold.
 
 | Task | Command |
 | --- | --- |
@@ -115,9 +115,11 @@ The check prints one line per test. It exits with an error if the default logo, 
 | Check a sheet before Rick sees it | `python brand/brand.py review T06.md show` |
 | Check a sheet before production or after launch | `python brand/brand.py review T06.md production` or `launch` |
 
-Rick approves every change to the logo, icon or colors. After he approves one, follow these steps:
+The lock starts from the logo files at commit `bb99d2e`. That baseline records what the files were. It does not record an approval.
 
-1. Update the hash in [approved.sha256](brand/approved.sha256) or [originals.sha256](proof/originals.sha256).
+Get Rick's approval before you change the logo, icon or colors. After Rick approves a change, follow these steps:
+
+1. Update the hash in [locked.sha256](brand/locked.sha256) or [originals.sha256](proof/originals.sha256).
 2. Run the check. It prints the new lock value.
 3. Add an entry with Rick's approval, its date and that value to `approvals` in [defaults.json](brand/defaults.json).
 

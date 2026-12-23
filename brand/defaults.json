@@ -18,11 +18,10 @@
   "approval": {
     "approver": "Rick",
     "colors": ["#5701AE", "#FF0E52", "#FF9C36", "#0C0C0C", "#F7F7F7"],
-    "locks": ["proof/originals.sha256", "brand/approved.sha256"],
+    "locks": ["proof/originals.sha256", "brand/locked.sha256"],
     "folders": ["originals", "merch", "cut", "V2/brand"],
-    "approvals": [
-      {"by": "Rick", "date": "2026-12-13", "covers": "Logo 1, Icon 1 and their colors as the default", "locks_sha256": "cbb47ee748fa8afc64625ffd2d7e7b4fc8ae62bccea147e65e621536884c4345"}
-    ]
+    "baseline": {"commit": "bb99d2e", "locks_sha256": "cbb47ee748fa8afc64625ffd2d7e7b4fc8ae62bccea147e65e621536884c4345"},
+    "approvals": []
   },
   "animation": {
     "power_pose": ["Left", "Right", "Bow", "Stem"],
