@@ -1,0 +1,27 @@
+name: CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Verify the original artwork
+        run: sha256sum --strict --check proof/originals.sha256
+      - name: Verify the locked brand files
+        run: sha256sum --strict --check brand/locked.sha256
+      - name: Check the Python sources
+        run: python3 -m py_compile src/*.py
